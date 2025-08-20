@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Cliente - GSC Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gsc-blue': '#1e3a8a',
+                        'gsc-orange': '#f97316',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-gsc-blue to-blue-800 text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-3xl font-bold tracking-wide">
+                    GSC Online
+                </div>
+                <div class="text-right">
+                    <div class="text-sm opacity-75">Portal do Cliente</div>
+                    <div class="text-lg font-semibold">Área Restrita</div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-gsc-blue via-blue-800 to-blue-900 text-white py-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                Como <span class="text-gsc-orange">Colaborar</span> para o Sucesso da sua Campanha
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed opacity-90">
+                Bem-vindo ao portal do cliente! Aqui você encontrará orientações essenciais sobre como 
+                colaborar conosco para maximizar os resultados do seu investimento em marketing político.
+            </p>
+        </div>
+    </section>
+
+    <!-- Introdução -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Sua Participação é Fundamental</h2>
+                <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                    O sucesso de uma campanha política depende não apenas da expertise da nossa equipe, 
+                    mas também da sua colaboração ativa. Quanto mais alinhados estivermos, melhores serão os resultados. 
+                    Este guia foi criado para orientá-lo sobre as melhores práticas de colaboração.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seções de Colaboração -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Como Você Pode Colaborar</h2>
+            
+            <!-- Comunicação -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-gsc-blue">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gsc-blue text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mr-6">
+                            💬
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Comunicação Clara e Constante</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">O que você deve fazer:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Responder rapidamente às nossas solicitações
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Fornecer informações completas e precisas
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Manter um canal de comunicação sempre aberto
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Informar mudanças de agenda ou estratégia imediatamente
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-red-600 mb-3">O que você deve evitar:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-red-500 mr-2 mt-1">✗</span>
+                                    Demorar para responder mensagens importantes
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-red-500 mr-2 mt-1">✗</span>
+                                    Omitir informações relevantes
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-red-500 mr-2 mt-1">✗</span>
+                                    Tomar decisões unilaterais sem consultar a equipe
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conteúdo e Materiais -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-gsc-orange">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gsc-orange text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mr-6">
+                            📁
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Fornecimento de Conteúdo e Materiais</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">Materiais necessários:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-gsc-orange mr-2 mt-1">•</span>
+                                    Fotos profissionais em alta resolução
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-gsc-orange mr-2 mt-1">•</span>
+                                    Biografia atualizada e completa
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-gsc-orange mr-2 mt-1">•</span>
+                                    Propostas e plano de governo detalhados
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-gsc-orange mr-2 mt-1">•</span>
+                                    Histórico de realizações e conquistas
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-gsc-orange mr-2 mt-1">•</span>
+                                    Agenda de eventos e compromissos
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">Prazos e organização:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Entregar materiais dentro dos prazos acordados
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Organizar arquivos em pastas identificadas
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Revisar e aprovar conteúdos rapidamente
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Manter backup de todos os materiais
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aprovações e Feedback -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-green-500">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-green-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mr-6">
+                            ✅
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Processo de Aprovações e Feedback</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">Tempo de Resposta Ideal:</h4>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-gsc-blue">24h</div>
+                                    <div class="text-sm text-gray-600">Conteúdos para redes sociais</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-gsc-blue">48h</div>
+                                    <div class="text-sm text-gray-600">Materiais gráficos</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-gsc-blue">72h</div>
+                                    <div class="text-sm text-gray-600">Estratégias e planejamentos</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-lg font-semibold text-green-600 mb-3">Feedback eficaz:</h4>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start">
+                                        <span class="text-green-500 mr-2 mt-1">✓</span>
+                                        Seja específico nos comentários
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-green-500 mr-2 mt-1">✓</span>
+                                        Indique claramente o que deve ser alterado
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-green-500 mr-2 mt-1">✓</span>
+                                        Forneça referências quando possível
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-red-600 mb-3">Evite:</h4>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start">
+                                        <span class="text-red-500 mr-2 mt-1">✗</span>
+                                        Comentários vagos como "não gostei"
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-red-500 mr-2 mt-1">✗</span>
+                                        Mudanças de última hora sem justificativa
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-red-500 mr-2 mt-1">✗</span>
+                                        Aprovações condicionais sem clareza
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disponibilidade e Agenda -->
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-purple-500">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-purple-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mr-6">
+                            📅
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Gestão de Agenda e Disponibilidade</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">Planejamento de agenda:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Compartilhe sua agenda com antecedência
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Reserve horários para criação de conteúdo
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Informe indisponibilidades com 48h de antecedência
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-green-500 mr-2 mt-1">✓</span>
+                                    Mantenha flexibilidade para oportunidades
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gsc-blue mb-3">Durante eventos e gravações:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-purple-500 mr-2 mt-1">•</span>
+                                    Chegue pontualmente aos compromissos
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-purple-500 mr-2 mt-1">•</span>
+                                    Esteja preparado com os materiais necessários
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-purple-500 mr-2 mt-1">•</span>
+                                    Siga as orientações da equipe de produção
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-purple-500 mr-2 mt-1">•</span>
+                                    Mantenha o celular no silencioso
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados da Colaboração -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Os Resultados da Sua Colaboração</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-green-50 rounded-lg p-6">
+                        <div class="text-4xl text-green-500 mb-4">⚡</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Maior Agilidade</h3>
+                        <p class="text-gray-600">Processos mais rápidos e entregas no prazo</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-6">
+                        <div class="text-4xl text-blue-500 mb-4">🎯</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Melhor Precisão</h3>
+                        <p class="text-gray-600">Conteúdos mais alinhados com seus objetivos</p>
+                    </div>
+                    <div class="bg-orange-50 rounded-lg p-6">
+                        <div class="text-4xl text-orange-500 mb-4">📈</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Melhores Resultados</h3>
+                        <p class="text-gray-600">Campanhas mais eficazes e impactantes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato de Emergência -->
+    <section class="py-16 bg-gsc-blue text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6">Canais de Comunicação</h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Mantenha sempre estes contatos salvos para comunicação rápida com nossa equipe
+                </p>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6">
+                        <div class="text-3xl mb-4">📱</div>
+                        <h3 class="text-lg font-bold mb-2">WhatsApp Urgente</h3>
+                        <p class="text-gsc-orange font-semibold">(11) 99999-9999</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6">
+                        <div class="text-3xl mb-4">📧</div>
+                        <h3 class="text-lg font-bold mb-2">E-mail Principal</h3>
+                        <p class="text-gsc-orange font-semibold">cliente@gsconline.com.br</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6">
+                        <div class="text-3xl mb-4">💬</div>
+                        <h3 class="text-lg font-bold mb-2">Telegram</h3>
+                        <p class="text-gsc-orange font-semibold">@gsconline_suporte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold text-gsc-orange mb-4">GSC Online</div>
+            <p class="text-gray-400 mb-4">
+                Portal do Cliente - Área Restrita
+            </p>
+            <p class="text-gray-500 text-sm">
+                &copy; 2024 GSC Online. Este conteúdo é exclusivo para clientes contratados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for any internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
